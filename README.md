@@ -14,6 +14,38 @@ CampusPulse is a university platform for public room availability, class timetab
 - Administrator-managed transport ways
 - Rotatable 3D building view with live room status
 
+## Screenshots
+
+These screenshots were captured from a local run of CampusPulse.
+
+### Home
+
+![Home page with room search and counts of available and occupied rooms](docs/screenshots/01-home.png)
+
+### Find a Room
+
+![Find a Room for Monday 28 December 2026 at 09:00, showing 143 available rooms and 1 occupied room](docs/screenshots/02-find-room.png)
+
+### Buildings and rooms
+
+![3D view of Building 1 with rooms shown in green as available](docs/screenshots/03-buildings-3d-view.png)
+
+### Room 326
+
+![Room 326 detail page with current status and the weekly timetable](docs/screenshots/04-room-326-detail.png)
+
+### Agent booking
+
+![Agent booking form for room 326](docs/screenshots/05-agent-booking-form.png)
+
+### Admin overview
+
+![University Office admin overview with room counts and links to office tools](docs/screenshots/06-admin-overview.png)
+
+### Timetable manager
+
+![Admin timetable manager for batch Y1-E](docs/screenshots/07-admin-timetable-manager.png)
+
 ## Roles
 
 - `admin`: manages campus rooms, timetables, exceptions, accounts, bookings, and transport ways
